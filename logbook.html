@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logbook | Gardening for Beginners</title>
+
+  <!-- CSS + Fonts -->
+  <link rel="stylesheet" href="CSS/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <nav class="top-nav">
+      <a href="index.html" class="nav-logo">
+        <img src="images/gardenlogo.png" alt="Gardening for Beginners logo">
+      </a>
+
+      <div class="nav-right">
+        <a href="logbook.html" class="nav-link">Logbook</a>
+        <a href="about.html" class="nav-link">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+  <section class="gallery">
+    <h1 class="abouthead">My Logbook</h1>
+
+    <p class="logbook-intro">
+      Track the plants you’re growing and mark your progress as you learn.
+    </p>
+
+    <div id="logbook-grid" class="logbook-grid"></div>
+
+    <p id="logbook-empty" class="logbook-empty" style="display:none;">
+      No plants yet — add some from a home page.
+    </p>
+  </section>
+</main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-left">© Gardening for Beginners</div>
+    <div class="footer-center">All rights reserved</div>
+    <div class="footer-right">Site by Claire Pardy</div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="JS/plant-data.js"></script>
+  <script src="JS/logbook-page.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plant Details | Grow Hub</title>
+
+  <!-- CSS + fonts -->
+  <link rel="stylesheet" href="CSS/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="plant-page">
+
+  <!-- NAV -->
+  <header class="site-header">
+    <nav class="top-nav">
+      <a href="index.html" class="nav-logo">
+        <img src="images/gardenlogo.png" alt="Grow Hub Logo">
+      </a>
+      <div class="nav-right">
+        <a href="logbook.html" class="nav-link">Logbook</a>
+        <a href="about.html" class="nav-link">About</a>
+      </div>
+    </nav>
+  </header>
+    
+      <a href="index.html" class="back-arrow">← Back</a>
+
+  <!-- MAIN LAYOUT -->
+  <main class="plant-layout">
+    <!-- LEFT: image -->
+    <section class="plant-image-wrap">
+      <img id="plant-image" src="" alt="">
+      <button class="add-btn" id="add-to-logbook" aria-label="Add to logbook">+</button>
+    </section>
+
+    <!-- RIGHT: text + accordions -->
+    <section class="plant-info">
+      <h1 id="plant-name"></h1>
+      <p id="plant-description" class="plant-description"></p>
+
+      <!-- “Accordion” sections using <details> -->
+      <details class="accordion">
+        <summary>Watering</summary>
+        <p id="plant-watering"></p>
+      </details>
+
+      <details class="accordion">
+        <summary>Sunlight</summary>
+        <p id="plant-sunlight"></p>
+      </details>
+
+      <details class="accordion">
+        <summary>Soil</summary>
+        <p id="plant-soil"></p>
+      </details>
+
+      <details class="accordion">
+        <summary>Lifespan</summary>
+        <p id="plant-lifespan"></p>
+      </details>
+
+      <details class="accordion">
+        <summary>Tools you’ll need</summary>
+        <p id="plant-tools"></p>
+      </details>
+    </section>
+  </main>
+
+<script src="JS/plant-data.js"></script>
+<script src="JS/plant-page.js"></script>
+  
+<footer class="site-footer">
+  <div class="footer-left">© gardening for beginners</div>
+  <div class="footer-center">all rights reserved</div>
+  <div class="footer-right">site by Claire Pardy</div>
+</footer>
+  
+</body>
+</html>
